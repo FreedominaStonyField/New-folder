@@ -2,10 +2,19 @@
 /game/saves
 /game/cache
 
+# Python bytecode and caches.
+__pycache__/
+*.py[cod]
+
+# Editor noise.
+.DS_Store
+Thumbs.db
+
 # Compiled script files. These are important for saving, and so should
 # be preserved by developer and build systems after the game has been released.
 /game/**/*.rpyc
 /game/**/*.rpymc
+/game/**/*.rpyb
 
 # Files Ren'Py can generate.
 /game/**/*.bak
@@ -24,3 +33,9 @@
 /dialogue.tab
 /dialogue.txt
 /strings.json
+
+# Build outputs produced by the Ren'Py launcher.
+/*-dists/
+/tmp/
+/*.zip
+/*.tar.bz2
